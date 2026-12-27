@@ -17,25 +17,25 @@ While exploring and visualizing the dataset, a few clear trends stood out:
 The dataset (demand_forecasting.csv) contains historical retail store records across multiple regions and product categories.
 
 ### Model Predictor Features (X):
-• Price: Base product price
-• Discount: Discount percentage applied (0–100%)
-• Inventory Level: Current stock units available
-• Promotion: Promotional status (0 = No Promotion, 1 = Active Promotion)
-• Competitor Pricing: Competing product price in the market
-• Category: Product category (encoded via LabelEncoder)
+- Price: Base product price
+- Discount: Discount percentage applied (0–100%)
+- Inventory Level: Current stock units available
+- Promotion: Promotional status (0 = No Promotion, 1 = Active Promotion)
+- Competitor Pricing: Competing product price in the market
+- Category: Product category (encoded via LabelEncoder)
 
 ### Target Variable (y):
-• Demand: Predicted product demand in units
+- Demand: Predicted product demand in units
 
 
 ### Model Training & Hyperparameter Tuning:
-• Train/Test Split: 80% training data, 20% testing data.
-• Hyperparameter Optimization: Tuned using RandomizedSearchCV (25 iterations, 3-fold cross-validation) optimizing for Negative Mean Absolute Error (MAE).
-• Best Hyperparameters Found:
-	• n_estimators: 300
-	• max_depth: 8
-	• learning_rate: 0.05
-	• subsample: 0.8
-	• colsample_bytree: 1.0
-	• min_child_weight: 5
-• Evaluation: Evaluated on the test set using Root Mean Squared Error (RMSE ~ 35).
+- Train/Test Split: 80% training data, 20% testing data.
+- Hyperparameter Optimization: Tuned using RandomizedSearchCV (25 iterations, 3-fold cross-validation) optimizing for Negative Mean Absolute Error (MAE).
+- Best Hyperparameters Found:
+	- n_estimators: 300
+	- max_depth: 8
+	- learning_rate: 0.05
+	- subsample: 0.8
+	- colsample_bytree: 1.0
+	- min_child_weight: 5
+- Evaluation: Evaluated on the test set using Root Mean Squared Error (RMSE ~ 35).
